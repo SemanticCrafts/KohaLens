@@ -4,7 +4,7 @@
 
 ![Perl](https://img.shields.io/badge/perl-5.42.2-blue.svg) ![Version](https://img.shields.io/badge/version-0.1-blue)
 
-DISCLAIMER: Running Project for the International Symposium of Information Sciences (ISI) 2027!
+DISCLAIMER: Running Project for the International Symposium for Information Sciences (ISI) 2027!
 
 This small university project began at the Technical University of Applied Sciences Wildau, Germany, and is now being developed further at the Library of Crafts in Berlin, Germany.
 
